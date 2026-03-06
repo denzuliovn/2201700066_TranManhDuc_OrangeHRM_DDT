@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>TS_SearchEmployeeTests</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>29f3414c-182e-42b8-ba2b-37996ffabe60</testSuiteGuid>
+   <testCaseLink>
+      <guid>95975c86-bc89-44e6-a733-4efb5e1168f6</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC_SearchEmployee_DataDriven</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>1fb1762a-77f8-4e40-a06e-77d4b1d15ab3</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/TD_SearchEmployeeData</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>1fb1762a-77f8-4e40-a06e-77d4b1d15ab3</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>keyword</value>
+         <variableId>6afff524-f3db-4ca3-97c4-a3b1e5b552a8</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>1fb1762a-77f8-4e40-a06e-77d4b1d15ab3</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>expectedName</value>
+         <variableId>044b332e-f3cb-42fc-b703-99aa5bba9211</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>1fb1762a-77f8-4e40-a06e-77d4b1d15ab3</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>shouldFound</value>
+         <variableId>9f254f1e-d88f-4e79-a1d6-29aa9c09c53f</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>
